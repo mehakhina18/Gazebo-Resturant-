@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gazebo Restaurant</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:#fff;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1526234362653-3b75a0c07438') center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:50px;
+    color:#f5c542;
+}
+
+.hero p{
+    margin-top:10px;
+    font-size:18px;
+    color:#ddd;
+}
+
+.btn{
+    margin-top:20px;
+    padding:12px 25px;
+    background:#f5c542;
+    border:none;
+    color:#000;
+    font-weight:bold;
+    border-radius:8px;
+    cursor:pointer;
+    text-decoration:none;
+}
+
+/* NAV */
+nav{
+    position:sticky;
+    top:0;
+    background:#111;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:15px;
+    flex-wrap:wrap;
+    z-index:1000;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#f5c542;
+}
+
+/* SECTIONS */
+section{
+    padding:60px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+h2{
+    color:#f5c542;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+/* MENU */
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(200px,1fr));
+    gap:15px;
+}
+
+.item{
+    background:#1a1a1a;
+    padding:15px;
+    border-radius:10px;
+}
+
+/* REVIEWS */
+.review{
+    background:#1a1a1a;
+    padding:15px;
+    margin-bottom:10px;
+    border-radius:10px;
+}
+
+/* CONTACT */
+.contact{
+    text-align:center;
+    background:#111;
+    padding:30px;
+    border-radius:10px;
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+    color:#777;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+    .hero h1{font-size:32px;}
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Gazebo Restaurant</h1>
+    <p>Authentic Pakistani Dining in Karachi | Rs 1 – 1,000 per person</p>
+    <a class="btn" href="#menu">Explore Menu</a>
+</div>
+
+<!-- NAV -->
+<nav>
+    <a href="#overview">Overview</a>
+    <a href="#menu">Menu</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- OVERVIEW -->
+<section id="overview">
+    <h2>Overview</h2>
+    <p style="text-align:center; color:#ccc;">
+        Gazebo Restaurant is a well-known Pakistani dining spot in DHA Phase 5, Karachi.
+        It offers traditional flavors, affordable pricing, and a family-friendly environment.
+        Perfect for dine-in, takeaway, and delivery.
+    </p>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+    <h2>Menu Highlights</h2>
+    <div class="menu">
+        <div class="item">Chicken Karahi</div>
+        <div class="item">Beef Biryani</div>
+        <div class="item">Chicken Handi</div>
+        <div class="item">Seekh Kabab</div>
+        <div class="item">Daal Makhni</div>
+        <div class="item">Roghni Naan</div>
+    </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="review">⭐ 4.2 - “Great taste and budget friendly food.”</div>
+    <div class="review">⭐ “Best Pakistani food in DHA area.”</div>
+    <div class="review">⭐ “Service is fast and environment is clean.”</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center; color:#ccc;">
+        Located at Saba Commercial DHA Phase 5, Gazebo Restaurant serves traditional Pakistani cuisine
+        with rich flavors and fresh ingredients. Loved by families and food lovers in Karachi.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact & Location</h2>
+    <div class="contact">
+        <p><b>Phone:</b> +92 21 35247682</p>
+        <p><b>Address:</b> Saba Avenue, DHA Phase 5 Extension, Karachi</p>
+        <p><b>Status:</b> Open · Closes 10:30 PM</p>
+
+        <a class="btn" href="https://wa.me/922135247682" target="_blank">Order on WhatsApp</a>
+        <a class="btn" href="https://maps.google.com" target="_blank">Get Directions</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+    © 2026 Gazebo Restaurant | Traditional Taste of Karachi
+</div>
+
+</body>
+</html>
